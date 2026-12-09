@@ -1,0 +1,7 @@
+# Never commit secrets. The signing private key and any .env file live
+# only on the seller's machine / in the Deno Deploy dashboard.
+private-key.jwk
+.env
+*.zip
+*.sig
+*.sha256

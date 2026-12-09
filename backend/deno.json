@@ -1,0 +1,1 @@
+{"imports":{},"tasks":{"check":"deno check main.ts signing/generate_keys.ts signing/sign.ts scripts/gen_code.ts","start":"deno run --allow-net --allow-env main.ts","test":"deno test --allow-net --allow-env --allow-read tests/"}}
